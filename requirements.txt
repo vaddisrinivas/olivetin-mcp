@@ -270,9 +270,9 @@ exceptiongroup==1.3.2 \
     --hash=sha256:41c6a70dfec22050d3d8b43386b059a4dc0bca3f3d40a40971cb206fff1785af \
     --hash=sha256:ca82e69f0cb535fbde934885744b67669a3efddd50fe7bc00d3398839fcaddec
     # via fastmcp-slim
-fastmcp==4.2.3 \
-    --hash=sha256:0c9d1739d59e89506489bea589dec6193d204ab86e9739333d6bb46c13476477 \
-    --hash=sha256:82fde5c1db2a6d865015726b15502a2657205e4549295dc1357fcb7b1c521a4d
+fastmcp==4.2.6 \
+    --hash=sha256:828b8b34f4b0b4656ee7e2cdfc49989e30d6a2b4b3d234fd3203fe1bb3632734 \
+    --hash=sha256:df629f183202124342a2cad58b069b4058d8bb53696a015694e41b128bf21651
     # via olivetin-mcp
 fastmcp-slim==4.2.3 \
     --hash=sha256:6d68766ad18d5966230d7216c1e070325ffc547a3c8bc49172174f6c42ea617d \
